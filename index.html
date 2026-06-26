@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Omar Aseef</h1>
+    
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<div class="section hero">
+
+    <img src="profile.png" alt="Profile Photo">
+
+    <h2>Hello, I'm Omar Aseef</h2>
+    <h3>Web Development Student</h3>
+
+    <p>
+        I am learning how to build simple websites
+        using HTML and CSS.
+    </p>
+
+</div>
+
+<!-- اكمل بقية الاقسام هنا -->
+
+    <section id="about-me">
+        <h2>من أنا (About Me)</h2>
+        <p>
+            مرحباً بك في موقعي! أنا مصمم ومطور ويب مبتدئ، أدرس حالياً تقنيات الويب الحديثة وأسعى لتطوير مهاراتي لبناء واجهات مستخدم مذهلة. 
+            <strong>شغفي الأساسي هو البرمجة</strong>، وأقضي الكثير من وقتي في تعلم كل ما هو جديد في هذا المجال الواسع لتقديم حلول رقمية مبتكرة. 
+            أؤمن بأن <mark>التعلم المستمر هو مفتاح النجاح</mark> في عالم التكنولوجيا المتسارع.
+        </p>
+        <blockquote>
+            "التعليم هو أقوى سلاح يمكنك استخدامه لتغيير العالم." - نيلسون مانديلا
+        </blockquote>
+    </section>
+
+    <hr>
+
+    <!-- 2) قسم My Skills -->
+    <section id="my-skills">
+        <h2>مهاراتي (My Skills)</h2>
+        <ul class="skills-list">
+            <li>لغة هيكلة صفحات الويب HTML</li>
+            <li>لغة تنسيق وتصميم الصفحات CSS</li>
+            <li>منصة إدارة المشاريع والتعاون البرمجي GitHub</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- 3) قسم My Projects -->
+    <section id="my-projects">
+        <h2>مشاريعي (My Projects)</h2>
+        
+        <div class="project-card">
+            <h3>مشروع موقع السيرة الذاتية</h3>
+            <p>موقع شخصي متكامل يستعرض مؤهلاتي وخبراتي الشخصية باستخدام تقنيات الويب الأساسية.</p>
+            <a href="https://github.com" target="_blank">رابط المشروع على GitHub</a>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- 4) قسم Contact Me -->
+    <section id="contact-me">
+        <h2>تواصل معي (Contact Me)</h2>
+        <form action="#" method="POST" class="contact-form">
+            
+            <label for="username">الاسم:</label>
+            <input type="text" id="username" name="name" required placeholder="أدخل اسمك الكامل">
+
+            <label for="useremail">البريد الإلكتروني:</label>
+            <input type="email" id="useremail" name="email" required placeholder="name@example.com">
+
+            <label for="subject">عنوان الرسالة:</label>
+            <input type="text" id="subject" name="subject" required placeholder="موضوع الرسالة">
+
+            <label for="message">نص الرسالة:</label>
+            <textarea id="message" name="message" rows="5" required placeholder="اكتب رسالتك هنا..."></textarea>
+
+            <input type="submit" value="إرسال الرسالة" class="btn-submit">
+            
+        </form>
+    </section>
+
+</body>
+</html>
